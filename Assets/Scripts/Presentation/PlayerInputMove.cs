@@ -1,8 +1,6 @@
-using System;
-using System.Collections.Generic;
 using UnityEngine;
 
-public class PlayerInputHandler : MonoBehaviour
+public class PlayerInputMove : MonoBehaviour
 {
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private GameObject go;
